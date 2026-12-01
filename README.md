@@ -9,11 +9,11 @@ I've deployed and operated containerized applications on **Amazon ECS** and **Am
 Currently, I'm deepening my expertise in cloud architecture, platform automation, and bringing AI into DevOps workflows.
  
 ### 🛠️ What I Work On
-- ☁️ **Cloud:** AWS (ECS, EKS, EC2, IAM, CloudWatch, EventBridge) and Azure Cloud
+- ☁️ **Cloud:** AWS (ECS, EKS, EC2, IAM, Opensearch) and Azure Cloud
 - 🐳 **Containers & Orchestration:** Docker, Amazon ECS, Kubernetes (Amazon EKS)
 - 🔁 **CI/CD:** GitHub Actions, GitLab CI/CD, Azure DevOps Pipelines
 - 🏗️ **Infrastructure as Code:** Terraform
-- 📈 **Monitoring & Alerting:** CloudWatch, EventBridge, Slack alert integrations
+- 📈 **Monitoring & Alerting:** CloudWatch, Grafana, Prometheus , Loki, Alloy, Slack alert integrations
 - 🚨 **Production Support:** incident troubleshooting, root cause analysis, and fixes for live systems
 - 🔐 **Security:** IAM roles and policies, least-privilege access
 - 🐧 **Linux & Git:** server administration, scripting, and branching workflows
